@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "grid_size": 128,
+  "requested_colors": 10,
+  "framing": {
+    "mode": "crop",
+    "center": [
+      0.5,
+      0.5
+    ]
+  },
+  "analysis": {
+    "min_coverage_percent": 0.5,
+    "accent_weight": 1.0
+  },
+  "colors": [
+    {
+      "source": "#F06832",
+      "target": "#F06832",
+      "coverage_percent": 3.7231,
+      "prominence": 0.5747
+    },
+    {
+      "source": "#262824",
+      "target": "#262824",
+      "coverage_percent": 5.0903,
+      "prominence": 0.1672
+    },
+    {
+      "source": "#88795D",
+      "target": "#88795D",
+      "coverage_percent": 2.179,
+      "prominence": 0.3182
+    },
+    {
+      "source": "#E9BB4D",
+      "target": "#E9BB4D",
+      "coverage_percent": 1.3611,
+      "prominence": 0.4972
+    },
+    {
+      "source": "#2B4C61",
+      "target": "#2B4C61",
+      "coverage_percent": 0.7507,
+      "prominence": 0.3184
+    },
+    {
+      "source": "#12130C",
+      "target": "#12130C",
+      "coverage_percent": 2.9297,
+      "prominence": 0.1458
+    },
+    {
+      "source": "#CB4F3C",
+      "target": "#CB4F3C",
+      "coverage_percent": 0.5005,
+      "prominence": 0.5957
+    },
+    {
+      "source": "#DEBE78",
+      "target": "#DEBE78",
+      "coverage_percent": 0.647,
+      "prominence": 0.4005
+    },
+    {
+      "source": "#544636",
+      "target": "#544636",
+      "coverage_percent": 1.6602,
+      "prominence": 0.298
+    },
+    {
+      "source": "#C18955",
+      "target": "#C18955",
+      "coverage_percent": 1.0681,
+      "prominence": 0.4515
+    }
+  ]
+}

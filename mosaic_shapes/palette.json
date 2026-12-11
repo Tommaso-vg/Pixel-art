@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "grid_size": 128,
+  "requested_colors": 20,
+  "framing": {
+    "mode": "crop",
+    "center": [
+      0.5,
+      0.5
+    ]
+  },
+  "analysis": {
+    "min_coverage_percent": 0.5,
+    "accent_weight": 1.0
+  },
+  "colors": [
+    {
+      "source": "#228B99",
+      "target": "#228B99",
+      "coverage_percent": 3.1128,
+      "prominence": 0.4535
+    },
+    {
+      "source": "#26724B",
+      "target": "#26724B",
+      "coverage_percent": 1.7639,
+      "prominence": 0.4679
+    },
+    {
+      "source": "#37B1E0",
+      "target": "#37B1E0",
+      "coverage_percent": 1.7578,
+      "prominence": 0.5163
+    },
+    {
+      "source": "#185C85",
+      "target": "#185C85",
+      "coverage_percent": 0.5615,
+      "prominence": 0.5214
+    },
+    {
+      "source": "#267FCB",
+      "target": "#267FCB",
+      "coverage_percent": 0.8057,
+      "prominence": 0.5975
+    },
+    {
+      "source": "#1E534E",
+      "target": "#1E534E",
+      "coverage_percent": 1.0498,
+      "prominence": 0.4462
+    },
+    {
+      "source": "#56B8AB",
+      "target": "#56B8AB",
+      "coverage_percent": 0.7446,
+      "prominence": 0.4539
+    },
+    {
+      "source": "#2A8071",
+      "target": "#2A8071",
+      "coverage_percent": 3.0273,
+      "prominence": 0.4365
+    },
+    {
+      "source": "#2B6B7D",
+      "target": "#2B6B7D",
+      "coverage_percent": 2.301,
+      "prominence": 0.4399
+    },
+    {
+      "source": "#69A0B5",
+      "target": "#69A0B5",
+      "coverage_percent": 1.4221,
+      "prominence": 0.4291
+    },
+    {
+      "source": "#2A76A4",
+      "target": "#2A76A4",
+      "coverage_percent": 2.2766,
+      "prominence": 0.5082
+    },
+    {
+      "source": "#4B91BF",
+      "target": "#4B91BF",
+      "coverage_percent": 2.1362,
+      "prominence": 0.4915
+    },
+    {
+      "source": "#3D9A8B",
+      "target": "#3D9A8B",
+      "coverage_percent": 2.0325,
+      "prominence": 0.4646
+    },
+    {
+      "source": "#91CCE1",
+      "target": "#91CCE1",
+      "coverage_percent": 0.531,
+      "prominence": 0.3975
+    },
+    {
+      "source": "#49B5C5",
+      "target": "#49B5C5",
+      "coverage_percent": 1.6602,
+      "prominence": 0.4976
+    },
+    {
+      "source": "#3F8D60",
+      "target": "#3F8D60",
+      "coverage_percent": 1.3367,
+      "prominence": 0.4843
+    },
+    {
+      "source": "#6779B2",
+      "target": "#6779B2",
+      "coverage_percent": 0.5493,
+      "prominence": 0.4729
+    },
+    {
+      "source": "#74A09A",
+      "target": "#74A09A",
+      "coverage_percent": 0.7568,
+      "prominence": 0.3867
+    },
+    {
+      "source": "#3A6C65",
+      "target": "#3A6C65",
+      "coverage_percent": 1.1841,
+      "prominence": 0.3894
+    },
+    {
+      "source": "#1DA1E3",
+      "target": "#1DA1E3",
+      "coverage_percent": 0.824,
+      "prominence": 0.516
+    }
+  ]
+}
